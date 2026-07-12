@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "838185505851",
+    "project_id": "ija-kawer-c62e0",
+    "storage_bucket": "ija-kawer-c62e0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:838185505851:android:29f2a850812245da05381e",
+        "android_client_info": {
+          "package_name": "com.ijakawer.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "838185505851-5ijtjqt4r67dq201cb43g43m7ogfifsc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ijakawer.app",
+            "certificate_hash": "6fd707faf46f390a2a441f5de44b964a244b0d1e"
+          }
+        },
+        {
+          "client_id": "838185505851-s29khj134eo0a020bpda9n7q06vci5gl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3WqFyC1rc9sDLjXhMGFiEZEPeiL5eX4Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "838185505851-s29khj134eo0a020bpda9n7q06vci5gl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
